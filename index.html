@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<!-- Define o documento como HTML5 -->
+<html lang="pt-BR">
+<head>
+  <!-- Define a codificação de caracteres -->
+  <meta charset="UTF-8" />
+  <!-- Garante responsividade em dispositivos móveis -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Descrição para SEO -->
+  <meta name="description" content="Portfólio pessoal de Pedro Henrique Gerotti - Desenvolvedor Web" />
+  <!-- Título da aba do navegador -->
+  <title>Pedro Henrique Gerotti — Portfólio</title>
+  <!-- Importa a fonte Inter do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <!-- Importa o arquivo CSS principal -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ====== CABEÇALHO COM MENU DE NAVEGAÇÃO FIXO ====== -->
+  <header class="header">
+    <nav class="nav container">
+      <!-- Logo / nome -->
+      <a href="#inicio" class="logo">Pedro<span>.dev</span></a>
+
+      <!-- Botão hambúrguer (visível só no mobile) -->
+      <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Lista de links do menu -->
+      <ul id="menu" class="menu">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#experiencias">Experiências</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#cursos">Cursos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ====== CONTEÚDO PRINCIPAL ====== -->
+  <main>
+
+    <!-- ====== SEÇÃO INÍCIO (HOME) ====== -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <!-- Tag de destaque -->
+          <span class="tag">// portfólio pessoal</span>
+          <!-- Título principal (H1 único da página) -->
+          <h1>Olá, eu sou <span class="highlight">Pedro Henrique Gerotti</span></h1>
+          <!-- Descrição breve -->
+          <p>Estudante e desenvolvedor web em formação, apaixonado por criar
+             interfaces modernas, responsivas e funcionais usando HTML, CSS,
+             JavaScript e frameworks atuais, trabalhando atualmente com TI.</p>
+          <!-- Botões de ação -->
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary">Entre em contato</a>
+            <a href="#experiencias" class="btn btn-outline">Ver experiências</a>
+          </div>
+        </div>
+        <!-- Avatar com iniciais -->
+        <div class="hero-avatar" aria-hidden="true">PG</div>
+      </div>
+    </section>
+
+    <!-- ====== SEÇÃO EXPERIÊNCIAS ====== -->
+    <section id="experiencias" class="section">
+      <div class="container">
+        <span class="tag">// experiências</span>
+        <h2>Experiências Profissionais</h2>
+
+        <!-- Timeline vertical -->
+        <div class="timeline">
+          <article class="timeline-item">
+            <h3>Técnico em Informática</h3>
+            <p class="meta">Jc Eletroinfo Ltda. • 2024 — Atual</p>
+            <p>Desenvolvimento de interfaces responsivas, manutenção de máquinas em empresas, Infraestrutura de Redes, Manutenção em equipamentos eletrônicos</p>
+          </article>
+
+          <article class="timeline-item">
+            <h3>Suporte Técnico</h3>
+            <p class="meta">TI Soluções • 2024 — Atual</p>
+            <p>Atendimento a usuários, manutenção de hardware e instalação de
+               softwares corporativos, Estudo de placa mãe, Manutenção em nobreak, Manutenção em monitores.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SEÇÃO FORMAÇÃO ====== -->
+    <section id="formacao" class="section section-alt">
+      <div class="container">
+        <span class="tag">// formação</span>
+        <h2>Formação Acadêmica</h2>
+
+        <!-- Grid de cards de formação -->
+        <div class="grid-2">
+          <article class="card">
+            <h3>Análise e Desenvolvimento de Sistemas</h3>
+            <p class="meta">Faculdade de Tecnologia • 2024 — 2026</p>
+            <p>Graduação focada em desenvolvimento de software, banco de dados
+               e engenharia de sistemas.</p>
+          </article>
+
+          <article class="card">
+            <h3>Ensino Médio Completo</h3>
+            <p class="meta">Escola Estadual • 2022 — 2024</p>
+            <p>Formação básica concluída com ênfase em exatas.</p>
+            <p>Ensino superior Área de T.I 2025 - Atual</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SEÇÃO CURSOS E HABILIDADES ====== -->
+    <section id="cursos" class="section">
+      <div class="container">
+        <span class="tag">// cursos & skills</span>
+        <h2>Cursos & Habilidades</h2>
+
+        <div class="grid-2">
+          <!-- Coluna de habilidades técnicas -->
+          <div>
+            <h3>Hard Skills</h3>
+            <ul class="skills">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Tailwind CSS</li>
+              <li>Git & GitHub</li>
+              <li>Redes</li>
+              <li>Manutenção</li>
+            </ul>
+          </div>
+
+          <!-- Coluna de certificações -->
+          <div>
+            <h3>Certificações</h3>
+            <ul class="list">
+              <li>Desenvolvimento Web Front-End — 2025</li>
+              <li>Lógica de Programação — 2025</li>
+              <li>Inglês Intermediário — 2025</li>
+              <li>Infraestrutura de Redes 2024 - Atual</li>
+              <li>Técnico em Informática 2024 - Atual</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SEÇÃO CONTATO ====== -->
+    <section id="contato" class="section section-alt">
+      <div class="container">
+        <span class="tag">// contato</span>
+        <h2>Vamos conversar?</h2>
+        <p>Entre em contato pelas redes sociais ou envie uma mensagem direta.</p>
+
+        <!-- Links sociais -->
+        <div class="social">
+          <a href="mailto:gerottipedro@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/pedro-gerotti-a959a9386?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/gerottipedro-source" target="_blank" rel="noopener">GitHub</a>
+        </div>
+
+        <!-- Formulário de contato -->
+        <form id="form-contato" class="form">
+          <input type="text" id="nome" placeholder="Seu nome" required />
+          <input type="email" id="email" placeholder="Seu email" required />
+          <textarea id="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
+          <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== RODAPÉ ====== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Pedro Henrique Gerotti — Feito com HTML, CSS e JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Importa o script principal -->
+  <script src="js/script.js"></script>
+</body>
+</html>
